@@ -14,7 +14,7 @@ Any advanced/complex usage (eg. setting up multiple voiced AI bot factions) migh
 
 I use [Speechify](https://studio.speechify.com/dashboard). It's free with some restrictions, but for the purposes of making basic DayZ quest and NPC dialogue it does the job fine for me - there are probably other tools out there that are just as good if not better so look around.
 
-You can also just record your own voice or get friends or players on your server to act out NPCs if you want to - or play files that aren't voice audio at all if you have reason to.
+You can also just record your own voice or get friends or players on your server to act out NPCs if you want to - or play files that aren't voice audio at all if you have reason to (eg music).
 
 # How to edit the audio?
 
