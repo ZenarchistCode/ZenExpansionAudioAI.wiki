@@ -6,7 +6,7 @@ This mod relies on Expansion code for AI, so you need either [ExpansionBundle](h
 [ExpansionQuests](https://steamcommunity.com/sharedfiles/filedetails/?id=2828486817)
 [ExpansionMarket](https://steamcommunity.com/sharedfiles/filedetails/?id=2572328470)
 
-There may be bugs with the mod, I haven't experienced any on my own server but I only really use it for my safezone guards, my static NPC traders and my quests. 
+There may be bugs with the mod, I haven't experienced any on my own server but I only use it for my safezone guards, my static NPC traders and my quests. 
 
 Any advanced/complex usage (eg. setting up multiple voiced AI bot factions) might not be possible with the current codebase but feel free to modify my code and repack the mod if required.
 
