@@ -1,5 +1,3 @@
-Welcome to the ZenExpansionAudioAI wiki!
-
 Here are some example steps for setting up your own audio voice files.
 
 # Where to get voices?
