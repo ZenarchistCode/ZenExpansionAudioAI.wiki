@@ -1,1 +1,1 @@
-Welcome to the ZenExpansionAudioAI wiki!
+Setup Guide: [https://github.com/ZenarchistCode/ZenExpansionAudioAI/wiki/Setup-Guide](https://github.com/ZenarchistCode/ZenExpansionAudioAI/wiki/Setup-Guide)
