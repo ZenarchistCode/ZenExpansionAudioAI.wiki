@@ -1,3 +1,15 @@
+# What are the requirements?
+
+This mod relies on Expansion code for AI, so you need either [ExpansionBundle](https://steamcommunity.com/sharedfiles/filedetails/?id=2572331007) which includes all of their AI mods, or one or more of the following:
+
+[ExpansionAI](https://steamcommunity.com/sharedfiles/filedetails/?id=2792982069)
+[ExpansionQuests](https://steamcommunity.com/sharedfiles/filedetails/?id=2828486817)
+[ExpansionMarket](https://steamcommunity.com/sharedfiles/filedetails/?id=2572328470)
+
+There may be bugs with the mod, I haven't experienced any on my own server but I only really use it for my safezone guards, my static NPC traders and my quests. 
+
+Any advanced/complex usage (eg. setting up multiple voiced AI bot factions) might not be possible with the current codebase but feel free to modify my code and repack the mod if required.
+
 # Where to get voices?
 
 I use [Speechify](https://studio.speechify.com/dashboard). It's free with some restrictions, but for the purposes of making basic DayZ quest and NPC dialogue it does the job fine for me - there are probably other tools out there that are just as good if not better so look around.
