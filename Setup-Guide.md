@@ -16,7 +16,7 @@ Just remember to export your audio files in `.ogg` format or they won't work in-
 
 # How to add new audio files
 
-You will need to download the source code for my SoundSets mod which you can find here.
+You will need to download the source code for my SoundSets mod which you can [find here](https://github.com/ZenarchistCode/ZenExpansionAudioAI/archive/refs/heads/main.zip).
 
 You can also download the `scripts` part of the mod if you want to repack that too, but the only mod you need to edit as a server owner wanting to add voice files is the SoundSets mod.
 
