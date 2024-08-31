@@ -10,11 +10,13 @@ There may be bugs with the mod, I haven't experienced any on my own server but I
 
 Any advanced/complex usage (eg. setting up multiple voiced AI bot factions) might not be possible with the current codebase but feel free to modify my code and repack the mod if required.
 
+The mod is required to run on both server and client so pack it into your server modpack.
+
 # Where to get voices?
 
 I use [Speechify](https://studio.speechify.com/dashboard). It's free with some restrictions, but for the purposes of making basic DayZ quest and NPC dialogue it does the job fine for me - there are probably other tools out there that are just as good if not better so look around.
 
-You can also just record your own voice or get friends or players on your server to act out NPCs if you want to - or play files that aren't voice audio at all if you have reason to (eg music).
+You can also just record your own voice or get friends or players on your server to act out NPCs if you want to.
 
 # How to edit the audio?
 
