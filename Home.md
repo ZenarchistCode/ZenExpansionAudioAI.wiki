@@ -1,5 +1,3 @@
-Here are some example steps for setting up your own audio voice files.
-
 # Where to get voices?
 
 I use [Speechify](https://studio.speechify.com/dashboard). It's free with some restrictions, but for the purposes of making basic DayZ quest and NPC dialogue it does the job fine for me - there are probably other tools out there that are just as good if not better so look around.
